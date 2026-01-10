@@ -200,7 +200,7 @@ if (form) {
       return;
     }
 
-    const to = "tristanjames3d@gmail.com"; // TODO: swap to Emily's email
+    const to = "EmilyArtsHarpist@gmail.com"; // TODO: swap to Emily's email
     const subject = encodeURIComponent("Harp performance inquiry");
     const lines = [
       `Name: ${name}`,
